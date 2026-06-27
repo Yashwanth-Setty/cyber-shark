@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+dist-electron/
+release/
+out/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Environment & secrets — NEVER commit
+.env
+.env.*
+!.env.example
+integration-secrets.json
+.cyber-shark-secrets/
+*.secrets.json
+
+# Credentials & keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Electron / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editor & IDE
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# Optional caches
+.cache/
+.turbo/
+.eslintcache
+
+# Package manager
+.pnpm-store/

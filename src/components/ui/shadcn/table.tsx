@@ -1,0 +1,46 @@
+import * as React from 'react'
+import { cn } from '@/lib/utils'
+
+export function Table({ className, ...props }: React.HTMLAttributes<HTMLTableElement>) {
+  return (
+    <div className="relative w-full overflow-x-auto">
+      <table className={cn('w-full caption-bottom text-sm', className)} {...props} />
+    </div>
+  )
+}
+
+export function TableHeader({ className, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
+  return <thead className={cn('[&_tr]:bg-[var(--cs-surface)]', className)} {...props} />
+}
+
+export function TableBody({ className, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
+  return <tbody className={cn('[&_tr:last-child]:border-0', className)} {...props} />
+}
+
+export function TableRow({ className, ...props }: React.HTMLAttributes<HTMLTableRowElement>) {
+  return (
+    <tr
+      className={cn(
+        'border-b border-[var(--cs-border)] transition-colors hover:bg-[var(--cs-accent-muted)]/40 data-[state=selected]:bg-[var(--cs-accent-muted)]',
+        className,
+      )}
+      {...props}
+    />
+  )
+}
+
+export function TableHead({ className, ...props }: React.ThHTMLAttributes<HTMLTableCellElement>) {
+  return (
+    <th
+      className={cn(
+        'h-10 px-4 text-left align-middle text-[11px] font-semibold uppercase tracking-wider text-[var(--cs-text-muted)]',
+        className,
+      )}
+      {...props}
+    />
+  )
+}
+
+export function TableCell({ className, ...props }: React.TdHTMLAttributes<HTMLTableCellElement>) {
+  return <td className={cn('px-4 py-3 align-middle text-sm text-[var(--cs-text-secondary)]', className)} {...props} />
+}
